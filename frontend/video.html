@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" type="text/css" href="css/topnav.css"/>
+  <link rel="stylesheet" type="text/css" href="css/video.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  
+</head>
+
+<body>
+    <div class="topnav">
+        <a href="/">
+            <i class="fa-solid fa-house"></i>
+        </a>
+        <div class="search-container">
+            <form action="/search.html">
+                <input type="text" placeholder="Search.." name="q"><button type="submit"><img src="https://static.thenounproject.com/png/3255265-200.png"></button>
+            </form>
+        </div>
+
+        <a href="/upload.html" class="upload">
+            <i class="fa-solid fa-plus"></i>
+        </a>
+    </div>
+
+    <div class="video-player">
+        <video controls>
+            <source src="" type="video/mp4">
+        </video>
+        <div class="video-info">
+            <h1 class="title"></h1>
+            <h5 class="date"></h5>
+            <p class="description"></p>
+        </div>
+        
+    </div>
+
+    <script src="js/video.js"></script>
+
+</body>
+
+</html>

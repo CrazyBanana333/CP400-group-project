@@ -1,0 +1,84 @@
+* {box-sizing: border-box;}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.topnav {
+  overflow: hidden;
+  background-color: #e9e9e9;
+}
+
+.topnav a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  background-color: #a4a4a4;
+  color: black;
+}
+
+.topnav .search-container {
+  display: flex;
+  align-items: center;
+  float: left;
+  margin: 3px 0 0 35px;
+}
+
+.topnav input[type=text] {
+  margin: 0;
+  padding: 6px;
+  font-size: 17px;
+  border: none;
+  height: 34px;
+  width: 400px;
+  box-sizing: border-box;
+  border-radius: 30px 0 0 30px;
+}
+
+.topnav .search-container button {
+  position: relative;
+  top: 5px;
+  
+  margin: 0;
+  padding: 6px 3px;
+  background: #ddd;
+  font-size: 17px;
+  border: none;
+  cursor: pointer;
+  height: 35px;
+  width: 35px;
+  box-sizing: border-box;
+  border-radius: 0 30px 30px 0;
+}
+
+.topnav .search-container button:hover {
+  background-color: #a4a4a4;
+}
+
+.topnav .search-container button img {
+    max-width:100%;
+    max-height:100%;
+    padding: 0;
+    margin: 0;
+}
+
+.topnav .upload {
+  float: right;
+
+}
+
+.topnav .upload i {
+  font-size: 24px;
+}
+
+.topnav .upload:hover {
+    background-color: #a4a4a4;
+}

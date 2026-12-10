@@ -1,0 +1,35 @@
+.video-player {
+    display: block;
+    margin: 0 auto;
+    margin-top: 30px;
+    width: 75%;
+}
+
+video {
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    
+}
+.video-info {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    padding: 10px;
+    width: 100%;
+    background-color: lightgrey;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px
+}
+
+h5 {
+    color: dimgray;
+    margin-top: 0px
+}
+
+.description {
+    white-space: pre-line;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" type="text/css" href="css/topnav.css"/>
+  <link rel="stylesheet" type="text/css" href="css/upload.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="topnav">
+        <a href="/">
+            <i class="fa-solid fa-house"></i>
+        </a>
+        <div class="search-container">
+            <form action="/search.html">
+                <input type="text" placeholder="Search.." name="q"><button type="submit"><img src="https://static.thenounproject.com/png/3255265-200.png"></button>
+            </form>
+        </div>
+
+        <a href="/upload.html" class="upload">
+            <i class="fa-solid fa-plus"></i>
+        </a>
+    </div>
+
+    <div class="upload-container">
+        <form class="upload-form" id="upload-form">
+            <h2>Create Post</h2>
+
+            <input type="text" placeholder="Title" name="title" required>
+
+            <textarea placeholder="Description" name="description"></textarea>
+
+            <input type="file" name="video" accept="video/*" required>
+
+            <button type="submit">Submit</button>
+
+            <p id="upload-message"></p>
+        </form>
+    </div>
+
+    <script src="js/upload.js"></script>
+</body>
+
+</html>

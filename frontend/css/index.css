@@ -1,0 +1,83 @@
+.homepage {
+    padding: 25px 35px;
+    background-color: white;
+    color: #222;
+    min-height: calc(100vh - 80px);
+}
+
+.homepage h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 30px 20px;
+}
+
+.video-card {
+    min-width: 0;
+    cursor: pointer;
+}
+
+.video-thumbnail {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    background-color: #eee;
+    transition: transform 0.2s;
+}
+
+.video-card:hover .video-thumbnail {
+    transform: scale(1.02);
+}
+
+
+.video-info {
+    margin-top: 9px;
+}
+
+.video-info h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #222;
+    margin: 0;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.video-info p {
+    font-size: 13px;
+    color: #777;
+    margin-top: 6px;
+}
+
+a {
+    color: #eee;
+    text-decoration: none;
+}
+
+@media (max-width: 1100px) {
+    .video-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 800px) {
+    .video-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

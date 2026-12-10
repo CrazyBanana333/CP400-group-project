@@ -1,0 +1,41 @@
+services:
+  database:
+    image: mysql:8.0
+    container_name: mysql_server
+    env_file:
+      - .env
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+  backend:
+    build: ./backend
+    container_name: backend
+    env_file:
+      - .env
+    ports:
+      - "${SERVER_PORT}:3000"
+    environment:
+      DB_HOST: database
+      DB_PORT: ${DB_PORT}
+      DB_NAME: ${MYSQL_DATABASE}
+      DB_USER: ${MYSQL_USER}
+      DB_PASSWORD: ${MYSQL_PASSWORD}
+      PORT: ${SERVER_PORT}
+      FRONTEND_PORT: ${FRONTEND_PORT}
+    volumes:
+      - ./uploads:/app/uploads
+  frontend:
+    image: nginx:latest
+    container_name: frontend
+    ports:
+        - "8080:80"
+    volumes:
+        - ./frontend:/usr/share/nginx/html
+
+volumes:
+  db_data:
